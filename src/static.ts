@@ -31,6 +31,10 @@ const podcasts = [
     path: "programmi/grsicilia"
   },
   {
+    title: "GR Lombardia",
+    path: "programmi/grlombardia" 
+  },
+  {
     title: "Radio anch'io",
     path: "programmi/radioanchio"
   },

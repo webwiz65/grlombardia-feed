@@ -7,44 +7,17 @@ Questo repository genera dei feed RSS per i programmi di RaiPlay Sound, e sono g
 
 | Programma | Feed RSS |
 |----------|----------|
-| America7 | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/america7.xml |
-| Battiti | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/battiti.xml |
-| Body and soul | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/bodyandsoul.xml |
-| Detectives - Casi risolti e irrisolti | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/detectives-casirisoltieirrisolti.xml |
-| Eta Beta | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/etabeta.xml |
-| Giro del Mondo in una Coppa | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/girodelmondoinunacoppa.xml |
 | GR Friuli Venezia Giulia | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/grfriuliveneziagiulia.xml |
 | GR Lombardia | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/grlombardia.xml |
 | GR Puglia | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/grpuglia.xml |
 | GR Sicilia | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/grsicilia.xml |
 | GR1 | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/gr1.xml |
 | GR2 | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/gr2.xml |
-| GR3 | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/gr3.xml |
-| Il ritorno. Afghanistan, cinque anni dopo | https://giuliomagnifico.github.io/raiplaysound-feed/rss//programmi/ilritornoafghanistancinqueannidopo.xml |
-| Israele anno zero | https://giuliomagnifico.github.io/raiplaysound-feed/rss//programmi/israeleannozero.xml |
-| L'edicola di Radio1 | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/ledicoladiradio1.xml |
-| L'idealista | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/lidealista.xml |
-| La musica tra le righe | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/lamusicatralerighe.xml |
-| Lezioni di musica | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/lezionidimusica.xml |
-| Lillo e Greg 610 | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/lilloegreg610.xml |
-| Number Stations - Le radio delle spie | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/numberstations-leradiodellespie.xml |
-| Pillole di Eta Beta | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/pilloledietabeta.xml |
-| Prima Pagina | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/primapagina.xml |
-| Primo movimento | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/primomovimento.xml |
 | Radio anch'io | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/radioanchio.xml |
-| Radio3 Mondo | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/radio3mondo.xml |
 | Radio3 Scienza | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/radio3scienza.xml |
-| Revolution | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/revolution.xml |
-| Riverberi | https://giuliomagnifico.github.io/raiplaysound-feed/rss//programmi/riverberi.xml |
-| Sancho | https://giuliomagnifico.github.io/raiplaysound-feed/rss//programmi/sancho.xml |
 | Sei gradi | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/seigradi.xml |
-| Tra poco in edicola | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/trapocoinedicola.xml |
-| Tre soldi | https://giuliomagnifico.github.io/raiplaysound-feed/rss//programmi/tresoldi.xml |
 | Trenta minuti | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/radio3trentaminuti.xml |
-| Tutta la città ne parla | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/tuttalacittaneparla.xml |
-| Un giorno da pecora | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/ungiornodapecora.xml |
 | Wikiradio. Le voci della storia | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/wikiradiolevocidellastoria.xml |
-| Zapping | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/zapping.xml |
 
 ## Audiolibri
 

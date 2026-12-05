@@ -14,6 +14,7 @@ Questo repository genera dei feed RSS per i programmi di RaiPlay Sound, e sono g
 | Eta Beta | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/etabeta.xml |
 | Giro del Mondo in una Coppa | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/girodelmondoinunacoppa.xml |
 | GR Friuli Venezia Giulia | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/grfriuliveneziagiulia.xml |
+| GR Lombardia | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/grlombardia.xml |
 | GR Puglia | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/grpuglia.xml |
 | GR Sicilia | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/grsicilia.xml |
 | GR1 | https://giuliomagnifico.github.io/raiplaysound-feed/rss/programmi/gr1.xml |

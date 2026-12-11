@@ -219,16 +219,6 @@
     "date": "2026-11-11T07:24:00.000Z",
     "resolvedAt": 1796483078751
   },
-  "ContentItem-8597c337-d891-4edb-984f-0a26c8abbbbb": {
-    "mp3": "https://creativemedia8-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Lombardia_mp3/30805358.mp3",
-    "date": "2026-11-10T12:08:00.000Z",
-    "resolvedAt": 1796483079328
-  },
-  "ContentItem-bce92605-1ad6-4f1e-8c13-c7f98bf0ee44": {
-    "mp3": "https://creativemedia8-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Lombardia_mp3/30802967.mp3",
-    "date": "2026-11-10T07:16:00.000Z",
-    "resolvedAt": 1796483079880
-  },
   "ContentItem-2630112c-74e0-412f-ada0-e5463b3c4f3c": {
     "mp3": "https://creativemedia8-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Lombardia_mp3/27704937.mp3",
     "date": "2025-11-02T12:14:00.000Z",
@@ -258,5 +248,10 @@
     "mp3": "https://creativemedia8-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Lombardia_mp3/31042327.mp3",
     "date": "2026-12-09T12:16:00.000Z",
     "resolvedAt": 1796835627571
+  },
+  "ContentItem-74f9fa60-6e68-496e-a7cc-ad8cc05e40f3": {
+    "mp3": "https://creativemedia8-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Lombardia_mp3/31048629.mp3",
+    "date": "2026-12-10T07:40:00.000Z",
+    "resolvedAt": 1796948521419
   }
 }

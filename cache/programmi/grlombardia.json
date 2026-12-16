@@ -258,5 +258,10 @@
     "mp3": "https://creativemedia8-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Lombardia_mp3/31089543.mp3",
     "date": "2026-12-15T07:12:00.000Z",
     "resolvedAt": 1797371515040
+  },
+  "ContentItem-7ebd963f-af15-48b9-8774-65f2c93aaa7a": {
+    "mp3": "https://creativemedia9-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Lombardia_mp3/31100226.mp3",
+    "date": "2026-12-16T12:14:00.000Z",
+    "resolvedAt": 1797451088328
   }
 }

@@ -293,5 +293,15 @@
     "mp3": "https://creativemedia9-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Friuli_mp3/31185868.mp3",
     "date": "2026-12-28T12:16:00.000Z",
     "resolvedAt": 1798491267014
+  },
+  "ContentItem-0198693d-3e29-47c7-af6d-e7bb8d030dbc": {
+    "mp3": "https://creativemedia8-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Friuli_mp3/31192499.mp3",
+    "date": "2026-12-29T12:24:00.000Z",
+    "resolvedAt": 1798548473688
+  },
+  "ContentItem-135cfe5d-34b7-4fe5-81dd-4913e8e6d83c": {
+    "mp3": "https://creativemedia9-rai-it.akamaized.net/podcastcdn/GRRegionali_mp3/GRR_Friuli_mp3/31191005.mp3",
+    "date": "2026-12-29T07:32:00.000Z",
+    "resolvedAt": 1798548474671
   }
 }
